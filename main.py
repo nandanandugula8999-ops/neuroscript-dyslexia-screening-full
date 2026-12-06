@@ -30,7 +30,7 @@ CATEGORIES = ["Normal", "Reversal"]  # 0 = Normal, 1 = Reversal
 THREE_CLASS_NAMES = ["Corrected", "Normal", "Reversal"]
 ALL_ASYMMETRIC = ["b", "d", "p", "q", "E", "3", "S", "R", "N", "Z", "J", "2", "5", "7"]
 SYMMETRIC_CHARS = set("AHIMOTUVWXYacemnortuvwxz018il")
-STATIC_FILES = {"style.css", "script.js", "debug_input.png"}
+STATIC_FILES = {"style.css", "script.js", "debug_input.png", "favicon.svg"}
 
 DEFAULT_MODEL = "cnn_svm"
 
